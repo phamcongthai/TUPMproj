@@ -1,0 +1,5 @@
+diagrams==0.25.1
+matplotlib==3.11.2
+python-docx==1.2.0
+pypdf==7.0.0
+Pillow==13.0.0

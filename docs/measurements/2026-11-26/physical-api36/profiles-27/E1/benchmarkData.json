@@ -1,0 +1,78 @@
+{
+    "context": {
+        "build": {
+            "brand": "vivo",
+            "device": "PD2361",
+            "fingerprint": "vivo/PD2361/PD2361:16/BP2A.250605.031.A3/compiler260723204753:user/release-keys",
+            "id": "BP2A.250605.031.A3",
+            "model": "V2361A",
+            "type": "user",
+            "version": {
+                "codename": "REL",
+                "sdk": 36
+            }
+        },
+        "cpuCoreCount": 8,
+        "cpuLocked": false,
+        "cpuMaxFreqHz": 2630400000,
+        "memTotalBytes": 7619166208,
+        "sustainedPerformanceModeEnabled": false,
+        "artMainlineVersion": 360000009,
+        "osCodenameAbbreviated": "REL",
+        "compilationMode": "run-from-apk",
+        "payload": {}
+    },
+    "benchmarks": [
+        {
+            "name": "coldStartupWithBaselineProfile",
+            "params": {},
+            "className": "com.example.foodapp.macrobenchmark.StartupBenchmark",
+            "totalRunTimeNs": 21892754575,
+            "metrics": {
+                "timeToFullDisplayMs": {
+                    "minimum": 521.595104,
+                    "maximum": 642.000052,
+                    "median": 545.742865,
+                    "coefficientOfVariation": 0.11179714163648251,
+                    "runs": [
+                        642.000052,
+                        521.595104,
+                        545.742865
+                    ]
+                },
+                "timeToInitialDisplayMs": {
+                    "minimum": 465.002604,
+                    "maximum": 581.356511,
+                    "median": 487.195052,
+                    "coefficientOfVariation": 0.12084728803216611,
+                    "runs": [
+                        581.356511,
+                        465.002604,
+                        487.195052
+                    ]
+                }
+            },
+            "sampledMetrics": {},
+            "warmupIterations": 0,
+            "repeatIterations": 3,
+            "thermalThrottleSleepSeconds": 0,
+            "profilerOutputs": [
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 0",
+                    "filename": "StartupBenchmark_coldStartupWithBaselineProfile_iter000_2026-11-26-07-43-26.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 1",
+                    "filename": "StartupBenchmark_coldStartupWithBaselineProfile_iter001_2026-11-26-07-43-33.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 2",
+                    "filename": "StartupBenchmark_coldStartupWithBaselineProfile_iter002_2026-11-26-07-43-41.perfetto-trace"
+                }
+            ]
+        }
+    ]
+}

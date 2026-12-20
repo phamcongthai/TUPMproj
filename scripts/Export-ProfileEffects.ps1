@@ -44,6 +44,9 @@ try {
         $lines+=if($methodology.externalCompilation){'D: lazy + R8, cùng APK E; cài mới và chuẩn bị verify (không AOT).'}else{'D: lazy + R8, cùng APK E; CompilationMode.None.'}
     }
     $lines+=if($methodology.externalCompilation){'E/F: cùng mã app, lazy, R8 và đầu vào Baseline. Cài mới, cài Baseline rồi biên dịch speed-profile; F bật thêm Startup Profile. Macrobenchmark compilation.enabled=false giữ trạng thái đã chuẩn bị; xem external-compilation.log và dexopt-before.txt từng khối.'}else{'E/F: cùng mã app, lazy, R8 và đầu vào Baseline; CompilationMode.Partial/Require. F bật thêm Startup Profile.'}
+    if($methodology.foregroundPreparation){
+        $lines+=@('', '**Điều kiện riêng của máy này:** Trước mỗi nhóm lượt đo, mở app để công cụ chuẩn bị có thể chạy; xóa profile và mã biên dịch bằng compile --reset, rồi chuẩn bị lại cấu hình D/E/F. Xóa bộ đệm đồ họa một lần trước nhóm; không xóa lại giữa các lượt trong nhóm (dropShaders.enable=false). Các lượt sau có thể dùng lại bộ đệm này. Cả D/E/F đều theo cùng quy trình. Không gộp số liệu hoặc so sánh trực tiếp với phiên cũ dùng cách xóa bộ đệm khác.')
+    }
     $lines+=@('', '| So sánh | Ý nghĩa | TTID thay đổi | TTFD thay đổi |', '|---|---|---:|---:|')
     $pairs=if($ProfilePairOnly){@(@{before='E';after='F';meaning='Bổ sung Startup Profile'})}else{@(@{before='D';after='E';meaning='Biên dịch theo Baseline Profile'},@{before='E';after='F';meaning='Bổ sung Startup Profile'},@{before='A';after='F';meaning='Gói tối ưu đầy đủ so đối chứng'})}
     if($ProfilesOnly){$pairs=@($pairs | Where-Object {$_.before -ne 'A'})}

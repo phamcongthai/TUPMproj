@@ -1,0 +1,59 @@
+{
+  "result": "PASS",
+  "validMacrobenchmarkStarts": 47,
+  "device": "vivo V2361A, Android 16 / API 36",
+  "fingerprint": "vivo/PD2361/PD2361:16/BP2A.250605.031.A3/compiler260723204753:user/release-keys",
+  "runnerSha256": "2f4b58af9eaaf7d3fdef2de74eb1412f7981ec31fdebe209de318f3e90d34bfa",
+  "toolchain": {
+    "Macrobenchmark": "1.5.0",
+    "UiAutomator": "2.4.1",
+    "targetProfileInstaller": "1.4.1"
+  },
+  "apkSha256": {
+    "E": "b2664db3008b69ef71042e20340a12f1b67f72a8b992d10708badcbd21359ccf",
+    "F": "b92c7c1768e02a2485e429869be89fa649b09034f183d0e332d4c76ca9763a67"
+  },
+  "comparisons": [
+    {
+      "session": "profiles-27",
+      "technique": "Baseline Profile",
+      "before": "D",
+      "after": "E",
+      "nPerConfiguration": 9,
+      "TTIDBeforeMs": 526.38974,
+      "TTIDAfterMs": 493.986042,
+      "TTIDChangePercent": -6.155837687869825,
+      "TTFDBeforeMs": 657.923854,
+      "TTFDAfterMs": 561.733958,
+      "TTFDChangePercent": -14.62021712926067
+    },
+    {
+      "session": "profiles-27",
+      "technique": "Startup Profile",
+      "before": "E",
+      "after": "F",
+      "nPerConfiguration": 9,
+      "TTIDBeforeMs": 493.986042,
+      "TTIDAfterMs": 494.403386,
+      "TTIDChangePercent": 0.08448497822131085,
+      "TTFDBeforeMs": 561.733958,
+      "TTFDAfterMs": 563.407396,
+      "TTFDChangePercent": 0.29790579262076733
+    },
+    {
+      "session": "startup-confirmation-20",
+      "technique": "Startup Profile",
+      "before": "E",
+      "after": "F",
+      "nPerConfiguration": 10,
+      "TTIDBeforeMs": 607.4339585,
+      "TTIDAfterMs": 538.4992445,
+      "TTIDChangePercent": -11.348511724670063,
+      "TTFDBeforeMs": 692.6834115,
+      "TTFDAfterMs": 622.2162754999999,
+      "TTFDChangePercent": -10.17306533260326
+    }
+  ],
+  "fullTraceDirectory": "D:\\TUPMDD\\food-app\\build\\startup-study\\physical-api36-20261126-141108",
+  "scope": "Separate sessions; no pooling, no discarded measured observations, no statistical significance claim. Default Macrobenchmark launch and login assertion. Shader cache cleared once per block, not per iteration; differs from earlier Android 13 protocol."
+}

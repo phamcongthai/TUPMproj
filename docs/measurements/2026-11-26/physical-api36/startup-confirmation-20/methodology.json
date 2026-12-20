@@ -1,0 +1,24 @@
+﻿{
+    "foregroundPreparation":  true,
+    "emulator":  false,
+    "serial":  "10CF8414NM004XT",
+    "A":  "Eager, no R8; None",
+    "F":  "Lazy + R8 + Baseline + Startup; Partial Require",
+    "launchProtocol":  "Macrobenchmark startActivityAndWait default launcher Intent; original login assertion; no custom API launcher",
+    "scenario":  "Logged out cold start to login",
+    "E":  "Lazy + R8 + Baseline; Partial Require",
+    "noBuildBetweenBlocks":  true,
+    "shaderCachePolicy":  "Explicit DROP_SHADER_CACHE while foreground once per fresh-install block; automatic per-iteration shader clearing disabled because OEM blocks stopped-app receivers. Later iterations may reuse shaders. Not identical to earlier phone protocol.",
+    "compilationPreparation":  "Fresh uninstall/install per block; foreground initialization outside timing; compile --reset discards initialization ART profiles/artifacts; SKIP_FILE; D verify, E/F INSTALL_PROFILE + speed-profile; shader clear once before block; compilation.enabled=false and dropShaders.enable=false",
+    "date":  "2026-11-26T14:49:31.2694718+07:00",
+    "iterationsPerBlock":  5,
+    "order":  [
+                  "F1",
+                  "E1",
+                  "E2",
+                  "F2"
+              ],
+    "externalCompilation":  true,
+    "fingerprint":  "vivo/PD2361/PD2361:16/BP2A.250605.031.A3/compiler260723204753:user/release-keys",
+    "D":  "Same APK as E; CompilationMode.None"
+}

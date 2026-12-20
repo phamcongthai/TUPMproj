@@ -1,0 +1,12 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9D80518C618157E351A8BCCADAD7B315ABAB0DEC2FEC7630736502F3E6F68F62",
+        "Path":  "D:\\TUPMDD\\food-app\\scripts\\Confirm-ProfileEffects.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2F4B58AF9EAAF7D3FDEF2DE74EB1412F7981EC31FDEBE209DE318F3E90D34BFA",
+        "Path":  "D:\\TUPMDD\\food-app\\macrobenchmark\\build\\outputs\\apk\\benchmark\\macrobenchmark-benchmark.apk"
+    }
+]

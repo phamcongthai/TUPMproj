@@ -1,0 +1,65 @@
+{
+  "result": "PASS",
+  "starts": 20,
+  "blocks": [
+    {
+      "block": "F1",
+      "starts": 5,
+      "test": "coldStartupWithBaselineProfile",
+      "reportSha256": "bb1c4ac99505fc7e1e23023b944e29c73795d352439f9ea7ea54245625c59bd5"
+    },
+    {
+      "block": "E1",
+      "starts": 5,
+      "test": "coldStartupWithBaselineProfile",
+      "reportSha256": "86937f83aae2000716e2265929653955807e0da487400a47350e372c21a8adae"
+    },
+    {
+      "block": "E2",
+      "starts": 5,
+      "test": "coldStartupWithBaselineProfile",
+      "reportSha256": "5e512f5439e8fbda15efc44091d9f63fdc58aee43b44b2f111f8803795f83adc"
+    },
+    {
+      "block": "F2",
+      "starts": 5,
+      "test": "coldStartupWithBaselineProfile",
+      "reportSha256": "745c573c306ec19f402f1a3dc2e717e848af51330c21a9d8f9d6381d0771df96"
+    }
+  ],
+  "statistics": [
+    {
+      "configuration": "E",
+      "metric": "timeToInitialDisplayMs",
+      "n": 10,
+      "medianMs": 607.4339585,
+      "minimumMs": 480.0125,
+      "maximumMs": 668.973906
+    },
+    {
+      "configuration": "E",
+      "metric": "timeToFullDisplayMs",
+      "n": 10,
+      "medianMs": 692.6834115,
+      "minimumMs": 552.476979,
+      "maximumMs": 745.302864
+    },
+    {
+      "configuration": "F",
+      "metric": "timeToInitialDisplayMs",
+      "n": 10,
+      "medianMs": 538.4992445,
+      "minimumMs": 474.194427,
+      "maximumMs": 731.19125
+    },
+    {
+      "configuration": "F",
+      "metric": "timeToFullDisplayMs",
+      "n": 10,
+      "medianMs": 622.2162754999999,
+      "minimumMs": 543.105104,
+      "maximumMs": 827.103906
+    }
+  ],
+  "scope": "Checks data integrity and preparation evidence; does not establish statistical significance."
+}

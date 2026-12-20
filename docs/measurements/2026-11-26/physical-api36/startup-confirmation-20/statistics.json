@@ -1,0 +1,38 @@
+﻿[
+    {
+        "configuration":  "E",
+        "metric":  "timeToInitialDisplayMs",
+        "n":  10,
+        "medianMs":  607.4339585,
+        "minimumMs":  480.0125,
+        "maximumMs":  668.973906,
+        "meanMs":  591.4981977
+    },
+    {
+        "configuration":  "E",
+        "metric":  "timeToFullDisplayMs",
+        "n":  10,
+        "medianMs":  692.6834115,
+        "minimumMs":  552.476979,
+        "maximumMs":  745.302864,
+        "meanMs":  669.6528123
+    },
+    {
+        "configuration":  "F",
+        "metric":  "timeToInitialDisplayMs",
+        "n":  10,
+        "medianMs":  538.4992445,
+        "minimumMs":  474.194427,
+        "maximumMs":  731.19125,
+        "meanMs":  559.71461430000011
+    },
+    {
+        "configuration":  "F",
+        "metric":  "timeToFullDisplayMs",
+        "n":  10,
+        "medianMs":  622.21627549999994,
+        "minimumMs":  543.105104,
+        "maximumMs":  827.103906,
+        "meanMs":  640.95074439999985
+    }
+]

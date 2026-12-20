@@ -1,0 +1,25 @@
+﻿KẾT QUẢ ĐO TRÊN ANDROID 16 — 26/11/2026
+
+Thiết bị: vivo V2361A, Android 16 / API 36.
+Đã hoàn tất 47 lượt Macrobenchmark; hai đợt đều kiểm tra dữ liệu đạt.
+TTID: thời gian đến khi giao diện đầu tiên xuất hiện. TTFD: thời gian đến khi màn hình đăng nhập báo đã hiển thị đầy đủ.
+Các số bên dưới là trung vị; dấu âm nghĩa là thời gian giảm.
+
+profiles-27 — Baseline Profile (9 lượt mỗi cấu hình)
+TTID: 526.390 → 493.986 ms (-6.16%).
+TTFD: 657.924 → 561.734 ms (-14.62%).
+
+profiles-27 — Startup Profile (9 lượt mỗi cấu hình)
+TTID: 493.986 → 494.403 ms (+0.08%).
+TTFD: 561.734 → 563.407 ms (+0.30%).
+
+startup-confirmation-20 — Startup Profile (10 lượt mỗi cấu hình)
+TTID: 607.434 → 538.499 ms (-11.35%).
+TTFD: 692.683 → 622.216 ms (-10.17%).
+
+D/E dùng cùng APK, chỉ khác trạng thái biên dịch theo Baseline. E/F dùng cùng mã nguồn và Baseline; F bổ sung Startup Profile.
+R8 và cách khởi tạo của app giữ nguyên giữa các cấu hình.
+Bộ đệm đồ họa được xóa một lần trước mỗi nhóm lượt đo. Không gộp với phiên Android 13 có cách xóa bộ đệm khác.
+Macrobenchmark 1.5.0, UI Automator 2.4.1; không dùng số TotalTime của ADB thay số Macrobenchmark.
+Các lượt chẩn đoán lỗi trước đó không nằm trong 47 lượt này. Chưa kiểm định ý nghĩa thống kê.
+Tài liệu FinalDoc và README hướng dẫn không được sửa trong phiên đo này.

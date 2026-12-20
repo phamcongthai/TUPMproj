@@ -1,0 +1,5 @@
+﻿"configuration","metric","n","medianMs","minimumMs","maximumMs","meanMs"
+"E","timeToInitialDisplayMs","10","607.4339585","480.0125","668.973906","591.4981977"
+"E","timeToFullDisplayMs","10","692.6834115","552.476979","745.302864","669.6528123"
+"F","timeToInitialDisplayMs","10","538.4992445","474.194427","731.19125","559.7146143"
+"F","timeToFullDisplayMs","10","622.2162755","543.105104","827.103906","640.9507444"

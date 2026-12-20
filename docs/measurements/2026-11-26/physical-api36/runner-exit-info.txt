@@ -1,0 +1,28 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-11-26 14:20:37.726
+  package: com.example.foodapp.macrobenchmark
+    Historical Process Exit for uid=10292
+        ApplicationExitInfo #0:
+          timestamp=2026-11-26 14:32:17.849 pid=24302 realUid=10292 packageUid=10292 definingUid=10292 user=0
+          process=com.example.foodapp.macrobenchmark reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=125 pss=0,00 rss=0,00 description=stop com.example.foodapp.macrobenchmark due to forceStopPackageByUid 1000pid 4870 state=empty trace=null
+        ApplicationExitInfo #1:
+          timestamp=2026-11-26 14:29:47.813 pid=21135 realUid=10292 packageUid=10292 definingUid=10292 user=0
+          process=com.example.foodapp.macrobenchmark reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=125 pss=0,00 rss=0,00 description=stop com.example.foodapp.macrobenchmark due to forceStopPackageByUid 1000pid 4870 state=empty trace=null
+        ApplicationExitInfo #2:
+          timestamp=2026-11-26 14:27:36.646 pid=18894 realUid=10292 packageUid=10292 definingUid=10292 user=0
+          process=com.example.foodapp.macrobenchmark reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=125 pss=0,00 rss=0,00 description=stop com.example.foodapp.macrobenchmark due to stop by 20222 state=empty trace=null
+        ApplicationExitInfo #3:
+          timestamp=2026-11-26 14:24:56.432 pid=15756 realUid=10292 packageUid=10292 definingUid=10292 user=0
+          process=com.example.foodapp.macrobenchmark reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=125 pss=0,00 rss=0,00 description=stop com.example.foodapp.macrobenchmark due to stop by 17431 state=empty trace=null
+        ApplicationExitInfo #4:
+          timestamp=2026-11-26 14:22:01.432 pid=12234 realUid=10292 packageUid=10292 definingUid=10292 user=0
+          process=com.example.foodapp.macrobenchmark reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=125 pss=0,00 rss=0,00 description=stop com.example.foodapp.macrobenchmark due to stop by 13886 state=empty trace=null
+        ApplicationExitInfo #5:
+          timestamp=2026-11-26 14:13:49.032 pid=6475 realUid=10292 packageUid=10292 definingUid=10292 user=0
+          process=com.example.foodapp.macrobenchmark reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=125 pss=0,00 rss=0,00 description=stop com.example.foodapp.macrobenchmark due to finished inst state=empty trace=null

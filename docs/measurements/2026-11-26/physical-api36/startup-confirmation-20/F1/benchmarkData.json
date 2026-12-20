@@ -1,0 +1,92 @@
+{
+    "context": {
+        "build": {
+            "brand": "vivo",
+            "device": "PD2361",
+            "fingerprint": "vivo/PD2361/PD2361:16/BP2A.250605.031.A3/compiler260723204753:user/release-keys",
+            "id": "BP2A.250605.031.A3",
+            "model": "V2361A",
+            "type": "user",
+            "version": {
+                "codename": "REL",
+                "sdk": 36
+            }
+        },
+        "cpuCoreCount": 8,
+        "cpuLocked": false,
+        "cpuMaxFreqHz": 2630400000,
+        "memTotalBytes": 7619166208,
+        "sustainedPerformanceModeEnabled": false,
+        "artMainlineVersion": 360000009,
+        "osCodenameAbbreviated": "REL",
+        "compilationMode": "run-from-apk",
+        "payload": {}
+    },
+    "benchmarks": [
+        {
+            "name": "coldStartupWithBaselineProfile",
+            "params": {},
+            "className": "com.example.foodapp.macrobenchmark.StartupBenchmark",
+            "totalRunTimeNs": 35788955611,
+            "metrics": {
+                "timeToFullDisplayMs": {
+                    "minimum": 543.105104,
+                    "maximum": 827.103906,
+                    "median": 713.639114,
+                    "coefficientOfVariation": 0.18454638451188485,
+                    "runs": [
+                        827.103906,
+                        713.639114,
+                        717.628072,
+                        543.105104,
+                        543.44375
+                    ]
+                },
+                "timeToInitialDisplayMs": {
+                    "minimum": 476.523802,
+                    "maximum": 731.19125,
+                    "median": 618.486041,
+                    "coefficientOfVariation": 0.18578765656913568,
+                    "runs": [
+                        731.19125,
+                        618.486041,
+                        629.099218,
+                        476.523802,
+                        478.48651
+                    ]
+                }
+            },
+            "sampledMetrics": {},
+            "warmupIterations": 0,
+            "repeatIterations": 5,
+            "thermalThrottleSleepSeconds": 0,
+            "profilerOutputs": [
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 0",
+                    "filename": "StartupBenchmark_coldStartupWithBaselineProfile_iter000_2026-11-26-07-50-02.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 1",
+                    "filename": "StartupBenchmark_coldStartupWithBaselineProfile_iter001_2026-11-26-07-50-08.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 2",
+                    "filename": "StartupBenchmark_coldStartupWithBaselineProfile_iter002_2026-11-26-07-50-15.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 3",
+                    "filename": "StartupBenchmark_coldStartupWithBaselineProfile_iter003_2026-11-26-07-50-21.perfetto-trace"
+                },
+                {
+                    "type": "PerfettoTrace",
+                    "label": "Trace Iteration 4",
+                    "filename": "StartupBenchmark_coldStartupWithBaselineProfile_iter004_2026-11-26-07-50-29.perfetto-trace"
+                }
+            ]
+        }
+    ]
+}

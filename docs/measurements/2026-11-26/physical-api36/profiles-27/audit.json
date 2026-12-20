@@ -1,0 +1,111 @@
+{
+  "result": "PASS",
+  "starts": 27,
+  "blocks": [
+    {
+      "block": "D1",
+      "starts": 3,
+      "test": "coldStartupNoCompilation",
+      "reportSha256": "fd3544d8d8a4a1a6c3159fa4650c82a950d1c82e75b9ff8e0411b88f30731dfd"
+    },
+    {
+      "block": "E1",
+      "starts": 3,
+      "test": "coldStartupWithBaselineProfile",
+      "reportSha256": "04c194977c4cf573d5d06a73655fcb3df7870d8c9813b0e75824807a06373572"
+    },
+    {
+      "block": "F1",
+      "starts": 3,
+      "test": "coldStartupWithBaselineProfile",
+      "reportSha256": "843be304372446dd23243939a6e3a9d032b4521e7d1a009cef7b47b6b56ce973"
+    },
+    {
+      "block": "F2",
+      "starts": 3,
+      "test": "coldStartupWithBaselineProfile",
+      "reportSha256": "6dbf09a9e39b0faeb75c7ef87f19001d325cf800e09d46ccbf4a8964c2e1d5e7"
+    },
+    {
+      "block": "D2",
+      "starts": 3,
+      "test": "coldStartupNoCompilation",
+      "reportSha256": "1f89cb3d7d10df660aebb5862d3dd6e0e978704c596bd1178cfc4e389d6d47a1"
+    },
+    {
+      "block": "E2",
+      "starts": 3,
+      "test": "coldStartupWithBaselineProfile",
+      "reportSha256": "783dfa7f8ef95c621753501ef18ef0da7806e6c38caf7d9c2c838a103efd463e"
+    },
+    {
+      "block": "E3",
+      "starts": 3,
+      "test": "coldStartupWithBaselineProfile",
+      "reportSha256": "e0bf51be745cd1edd3669d50d0a8d09b77d1324550a0875d8173004e509a71f1"
+    },
+    {
+      "block": "F3",
+      "starts": 3,
+      "test": "coldStartupWithBaselineProfile",
+      "reportSha256": "7171e6c0e129bd2f57cb7d11beeee4cf074377c9fadeab1df283d1b942adb370"
+    },
+    {
+      "block": "D3",
+      "starts": 3,
+      "test": "coldStartupNoCompilation",
+      "reportSha256": "0501ecf312e5fbf147988a7d82ed0583311403e2e777f0b5dcca95b44d1d4657"
+    }
+  ],
+  "statistics": [
+    {
+      "configuration": "D",
+      "metric": "timeToInitialDisplayMs",
+      "n": 9,
+      "medianMs": 526.38974,
+      "minimumMs": 489.779167,
+      "maximumMs": 621.535208
+    },
+    {
+      "configuration": "D",
+      "metric": "timeToFullDisplayMs",
+      "n": 9,
+      "medianMs": 657.923854,
+      "minimumMs": 616.714323,
+      "maximumMs": 770.82901
+    },
+    {
+      "configuration": "E",
+      "metric": "timeToInitialDisplayMs",
+      "n": 9,
+      "medianMs": 493.986042,
+      "minimumMs": 465.002604,
+      "maximumMs": 581.356511
+    },
+    {
+      "configuration": "E",
+      "metric": "timeToFullDisplayMs",
+      "n": 9,
+      "medianMs": 561.733958,
+      "minimumMs": 521.595104,
+      "maximumMs": 642.000052
+    },
+    {
+      "configuration": "F",
+      "metric": "timeToInitialDisplayMs",
+      "n": 9,
+      "medianMs": 494.403386,
+      "minimumMs": 456.682864,
+      "maximumMs": 580.587448
+    },
+    {
+      "configuration": "F",
+      "metric": "timeToFullDisplayMs",
+      "n": 9,
+      "medianMs": 563.407396,
+      "minimumMs": 531.667083,
+      "maximumMs": 652.415573
+    }
+  ],
+  "scope": "Checks data integrity and preparation evidence; does not establish statistical significance."
+}

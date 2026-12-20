@@ -1,0 +1,33 @@
+﻿{
+    "phase1":  {
+                   "iterationsPerBlock":  3,
+                   "directory":  "profiles-27",
+                   "order":  [
+                                 "D1",
+                                 "E1",
+                                 "F1",
+                                 "F2",
+                                 "D2",
+                                 "E2",
+                                 "E3",
+                                 "F3",
+                                 "D3"
+                             ]
+               },
+    "secondaryMetric":  "timeToFullDisplayMs",
+    "serial":  "10CF8414NM004XT",
+    "primaryMetric":  "timeToInitialDisplayMs",
+    "phase2":  {
+                   "iterationsPerBlock":  5,
+                   "directory":  "startup-confirmation-20",
+                   "order":  [
+                                 "F1",
+                                 "E1",
+                                 "E2",
+                                 "F2"
+                             ]
+               },
+    "scope":  "Existing Android 13 APK pair reused unchanged on Android 16. D and E same APK, different ART preparation; F adds Startup DEX layout. No rebuilding, no dropping observations, no pooling phases.",
+    "plannedAt":  "2026-11-26T14:11:09.0738058+07:00",
+    "conditions":  "User authorized idle USB-connected phone; keep unlocked. Check thermal status and compilation proof; stop on invalid preparation."
+}

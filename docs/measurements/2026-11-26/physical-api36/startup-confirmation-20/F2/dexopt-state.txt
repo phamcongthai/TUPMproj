@@ -1,0 +1,24 @@
+﻿>       installReason=0
+        dataDir=/data/user/0/com.example.jetpackcompose.benchmark
+        firstInstallTime=2026-11-26 14:52:46
+>       uninstallReason=0
+        overlay paths:
+          /data/resource-cache/com.android.systemui-neutral-DxCT.frro
+>       installReason=0
+        dataDir=null
+        firstInstallTime=2026-11-26 14:52:46
+>       uninstallReason=0
+        gids=[3003]
+        runtime permissions:
+>       installReason=0
+        dataDir=null
+        firstInstallTime=2026-11-26 14:52:46
+>       uninstallReason=0
+        gids=[3003]
+        runtime permissions:
+> Dexopt state:
+    [com.example.jetpackcompose.benchmark]
+      path: /data/app/~~Cl1hyx4BZwXPxBpcEOSxVg==/com.example.jetpackcompose.benchmark-5LJSW5-kWYfG3_rQkrR8Lw==/base.apk
+>       arm64: [status=speed-profile] [reason=cmdline] [primary-abi]
+          [location is /data/app/~~Cl1hyx4BZwXPxBpcEOSxVg==/com.example.jetpackcompose.benchmark-5LJSW5-kWYfG3_rQkrR8Lw==/oat/arm64/base.odex]
+  

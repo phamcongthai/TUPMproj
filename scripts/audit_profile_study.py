@@ -33,6 +33,10 @@ for block in method['order']:
         prep = (folder / 'external-compilation.log').read_text(encoding='utf-8-sig')
         state = (folder / 'dexopt-before.txt').read_text(encoding='utf-8-sig')
         assert re.search(r'result=10\b', prep), block
+        if method.get('foregroundPreparation'):
+            assert 'Status: ok' in prep and prep.count('Success') >= 2, block
+            assert re.search(r'result=14\b', prep), block
+            assert method.get('shaderCachePolicy'), block
         expected_state = 'verify' if block[0] in 'AD' else 'speed-profile'
         assert f'[status={expected_state}]' in state, block
         if block[0] in 'EF':

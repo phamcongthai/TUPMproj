@@ -1,0 +1,10 @@
+﻿{
+    "protocol":  "Before each block: fresh install, initialize foreground outside timing, reset ART profiles/artifacts, SKIP_FILE=10, verify; E/F explicitly INSTALL_PROFILE=1; DROP_SHADER_CACHE=14 while foreground, force stop, E/F speed-profile. Default per-iteration shader drop disabled by supported 1.4.1 argument. Cached shaders may be reused within block. Both configurations use identical cache protocol.",
+    "reporting":  "New-phone within-study comparisons only; do not attribute cross-phone differences to OS version alone or pool with API33 measurements.",
+    "reason":  "Vivo stopped-app receiver blocks SKIP_FILE, INSTALL_PROFILE and DROP_SHADER_CACHE; default preflight failed before recording any valid start.",
+    "recordedAt":  "2026-11-26T14:19:16.0056233+07:00",
+    "launchProtocol":  "Final successful preflight uses original Macrobenchmark startActivityAndWait plus original login assertion. No explicitComponentLaunch argument, no custom Activity launch, no ADB timing substitution. Earlier launcher changes were unsuccessful diagnostics and are not used.",
+    "finalRunner":  "Macrobenchmark 1.5.0, UiAutomator 2.4.1. Target ProfileInstaller remains 1.4.1 in unchanged APKs.",
+    "devicePreparation":  "Vivo system process com.vivo.sps:rms force-stopped runner during earlier preflights. Runner battery policy changed from intelligent to allow background, verified selected XML. Temporary deviceidle whitelist for only runner and target, restored after study. User enabled runner app permissions. These changes were not isolated individually.",
+    "validatedAt":  "2026-11-26T14:41:56.4928972+07:00"
+}

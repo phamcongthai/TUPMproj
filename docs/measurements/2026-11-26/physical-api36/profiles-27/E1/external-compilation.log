@@ -1,0 +1,16 @@
+﻿Starting: Intent { cmp=com.example.jetpackcompose.benchmark/com.example.jetpackcompose.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.example.jetpackcompose.benchmark/com.example.jetpackcompose.MainActivity
+TotalTime: 678
+WaitTime: 688
+Complete
+Success
+Broadcasting: Intent { act=androidx.profileinstaller.action.SKIP_FILE flg=0x400000 cmp=com.example.jetpackcompose.benchmark/androidx.profileinstaller.ProfileInstallReceiver (has extras) }
+Broadcast completed: result=10
+Success
+Broadcasting: Intent { act=androidx.profileinstaller.action.INSTALL_PROFILE flg=0x400000 cmp=com.example.jetpackcompose.benchmark/androidx.profileinstaller.ProfileInstallReceiver }
+Broadcast completed: result=1
+Broadcasting: Intent { act=androidx.profileinstaller.action.BENCHMARK_OPERATION flg=0x400000 cmp=com.example.jetpackcompose.benchmark/androidx.profileinstaller.ProfileInstallReceiver (has extras) }
+Broadcast completed: result=14
+Success

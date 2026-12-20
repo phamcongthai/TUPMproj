@@ -1,0 +1,56 @@
+﻿[
+    {
+        "configuration":  "D",
+        "metric":  "timeToInitialDisplayMs",
+        "n":  9,
+        "medianMs":  526.38974,
+        "minimumMs":  489.779167,
+        "maximumMs":  621.535208,
+        "meanMs":  547.41482055555559
+    },
+    {
+        "configuration":  "D",
+        "metric":  "timeToFullDisplayMs",
+        "n":  9,
+        "medianMs":  657.923854,
+        "minimumMs":  616.714323,
+        "maximumMs":  770.82901,
+        "meanMs":  678.332794888889
+    },
+    {
+        "configuration":  "E",
+        "metric":  "timeToInitialDisplayMs",
+        "n":  9,
+        "medianMs":  493.986042,
+        "minimumMs":  465.002604,
+        "maximumMs":  581.356511,
+        "meanMs":  518.3504283333333
+    },
+    {
+        "configuration":  "E",
+        "metric":  "timeToFullDisplayMs",
+        "n":  9,
+        "medianMs":  561.733958,
+        "minimumMs":  521.595104,
+        "maximumMs":  642.000052,
+        "meanMs":  584.22598944444451
+    },
+    {
+        "configuration":  "F",
+        "metric":  "timeToInitialDisplayMs",
+        "n":  9,
+        "medianMs":  494.403386,
+        "minimumMs":  456.682864,
+        "maximumMs":  580.587448,
+        "meanMs":  507.02441544444446
+    },
+    {
+        "configuration":  "F",
+        "metric":  "timeToFullDisplayMs",
+        "n":  9,
+        "medianMs":  563.407396,
+        "minimumMs":  531.667083,
+        "maximumMs":  652.415573,
+        "meanMs":  574.258529888889
+    }
+]

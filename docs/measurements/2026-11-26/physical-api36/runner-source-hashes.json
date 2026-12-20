@@ -1,0 +1,22 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2F4B58AF9EAAF7D3FDEF2DE74EB1412F7981EC31FDEBE209DE318F3E90D34BFA",
+        "Path":  "D:\\TUPMDD\\food-app\\build\\startup-study\\physical-api36-20261126-141108\\formal-runner.apk"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BAB49E63AD8C288B4246FC8DE73A7BADA698502BD3866ADD06D337BE06A1678E",
+        "Path":  "D:\\TUPMDD\\food-app\\build\\startup-study\\physical-api36-20261126-141108\\StartupBenchmark-used.kt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4632999E555F74CC067FC394DB0015BB46E4FDF91AE2D992579DC494B3CCDA12",
+        "Path":  "D:\\TUPMDD\\food-app\\build\\startup-study\\physical-api36-20261126-141108\\macrobenchmark-build-used.gradle.kts"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "229EA16524FA8E8254CB68DB219212194987D42288096B84230FC5FEBB735CDA",
+        "Path":  "D:\\TUPMDD\\food-app\\scripts\\audit_profile_study.py"
+    }
+]
